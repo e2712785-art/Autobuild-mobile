@@ -12,13 +12,17 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Build Geode mod
+      - name: Download project
+        uses: actions/checkout@v4
+
+      - name: Compile for Android
         id: build
         uses: geode-sdk/build-geode-mod@main
         with:
+          sdk: given
           target: Android64
 
-      - name: Upload mod
+      - name: Upload compiled mod
         uses: actions/upload-artifact@v4
         with:
           name: AutoBuild-Android
