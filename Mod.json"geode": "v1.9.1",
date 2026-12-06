@@ -1,0 +1,11 @@
+{
+  "geode": "v1.9.1",
+  "gd": {
+    "android": "2.2081"
+  },
+  "id": "autobuild.mobile",
+  "name": "AutoBuild Mobile",
+  "version": "v1.0.0",
+  "developer": "AutoBuild Mobile",
+  "description": "Automatic decoration for selected Geometry Dash editor objects."
+}
